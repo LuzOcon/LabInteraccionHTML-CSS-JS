@@ -1,0 +1,23 @@
+/*  CSS   */
+/*  Selector universal (*): Aplicar un margen y relleno de base para los elementos*/
+
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+h1{
+    color: rgb(94, 130, 39);
+}
+/* Selector por id */
+#red{
+    color: rgb(181, 44, 35);
+}
+
+/* Selector por clase */
+.blue{
+    font-size: 20px;
+    color: rgb(1, 85, 159);
+    margin-bottom: 5px;   /* Espacio inferior entre elementos*/
+}
